@@ -1,0 +1,2 @@
+In order to test the whole Software, it is essential to have a server application that does not have to run on a Raspberry Pi.
+For this reason we have created the Test Server application, which should imitate the real Server App without using any of the hardware dependencies.
